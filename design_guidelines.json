@@ -1,0 +1,169 @@
+{
+  "project_name": "SheGuardian",
+  "design_philosophy": {
+    "persona": "E1: The Anti-AI Designer",
+    "core_principles": [
+      "Fusion over Imitation: Mix clinical precision with botanical warmth.",
+      "Emotion First: Every interaction should feel like a supportive hug, not a medical exam.",
+      "Asymmetry & Breath: Use whitespace and offset grids to create a natural, organic flow.",
+      "Texture over Gloss: Prefer matte, paper-like finishes over shiny, plastic gradients."
+    ],
+    "theme_strategy": "Primary Light Mode (Organic/Warm) with Dark Mode (Deep/Restful) toggle."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "\"Playfair Display\", serif",
+      "body": "\"Manrope\", sans-serif",
+      "mono": "\"JetBrains Mono\", monospace"
+    },
+    "import_instruction": "Add this to the top of /app/frontend/src/index.css: @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');",
+    "usage_rules": {
+      "h1": "font-serif text-5xl md:text-6xl font-semibold tracking-tight text-foreground",
+      "h2": "font-serif text-3xl md:text-4xl font-medium tracking-tight text-foreground/90",
+      "h3": "font-serif text-2xl font-medium text-foreground/80",
+      "body": "font-sans text-base leading-relaxed text-muted-foreground",
+      "label": "font-sans text-xs font-bold uppercase tracking-widest text-muted-foreground/70"
+    }
+  },
+  "colors": {
+    "palette_description": "Archetype 1: Organic & Earthy. A blend of warm terracotta, calming sage, and soft eggshell to create a sanctuary-like feel.",
+    "css_variables": {
+      "light": {
+        "--background": "40 20% 97%",
+        "--foreground": "220 20% 20%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "220 20% 20%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "220 20% 20%",
+        "--primary": "12 70% 60%",
+        "--primary-foreground": "0 0% 98%",
+        "--secondary": "150 20% 60%",
+        "--secondary-foreground": "0 0% 98%",
+        "--muted": "40 10% 90%",
+        "--muted-foreground": "220 10% 45%",
+        "--accent": "40 70% 75%",
+        "--accent-foreground": "220 20% 20%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "40 10% 85%",
+        "--input": "40 10% 85%",
+        "--ring": "12 70% 60%",
+        "--radius": "0.75rem"
+      },
+      "dark": {
+        "--background": "220 20% 10%",
+        "--foreground": "40 20% 95%",
+        "--card": "220 20% 14%",
+        "--card-foreground": "40 20% 95%",
+        "--popover": "220 20% 14%",
+        "--popover-foreground": "40 20% 95%",
+        "--primary": "12 70% 65%",
+        "--primary-foreground": "0 0% 98%",
+        "--secondary": "150 20% 50%",
+        "--secondary-foreground": "0 0% 98%",
+        "--muted": "220 20% 20%",
+        "--muted-foreground": "220 10% 65%",
+        "--accent": "40 70% 75%",
+        "--accent-foreground": "220 20% 10%",
+        "--destructive": "0 62.8% 30.6%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "220 20% 20%",
+        "--input": "220 20% 20%",
+        "--ring": "12 70% 65%"
+      }
+    }
+  },
+  "layout_strategies": {
+    "marketing_landing": {
+      "grid_type": "Mode A: The Tetris Grid",
+      "description": "Asymmetric, artistic, overlapping elements. Use large serif typography and generous whitespace.",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-8 p-8 md:p-12"
+    },
+    "dashboard": {
+      "grid_type": "Mode B: The Control Room (Softened)",
+      "description": "Dense but breathable. Use rounded corners and soft shadows instead of hard borders.",
+      "classes": "grid grid-cols-1 md:grid-cols-4 gap-6 p-6"
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-16",
+      "section_gap": "gap-12 md:gap-24",
+      "internal_card_padding": "p-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl transition-all duration-300 px-8 py-6 text-lg font-medium",
+      "secondary": "rounded-full bg-secondary/20 text-secondary-foreground hover:bg-secondary/30 border-none shadow-none transition-all duration-300 px-6 py-4",
+      "ghost": "rounded-full hover:bg-muted text-muted-foreground hover:text-foreground transition-colors"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground rounded-xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border-none",
+      "interactive": "bg-card hover:bg-accent/10 transition-colors cursor-pointer rounded-xl border border-border/50 hover:border-primary/50"
+    },
+    "inputs": {
+      "default": "rounded-lg border-border/50 bg-background/50 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
+    },
+    "navigation": {
+      "style": "Glassmorphism",
+      "classes": "backdrop-blur-xl bg-background/70 border-b border-border/40 sticky top-0 z-50"
+    }
+  },
+  "visual_assets": {
+    "images": [
+      {
+        "category": "Hero/Wellness",
+        "url": "https://images.pexels.com/photos/3820359/pexels-photo-3820359.jpeg",
+        "description": "Woman stretching in sunlight - Use for Landing Page Hero or Welcome Screen",
+        "placement": "Landing Page Hero, Login Screen Background"
+      },
+      {
+        "category": "Diet/Nutrition",
+        "url": "https://images.pexels.com/photos/1087568/pexels-photo-1087568.jpeg",
+        "description": "Healthy food bowl overhead - Use for Diet Plan or Food Logger",
+        "placement": "Food Intake Page, Diet Recommendations"
+      },
+      {
+        "category": "Mood/Journaling",
+        "url": "https://images.pexels.com/photos/6633771/pexels-photo-6633771.jpeg",
+        "description": "Cozy journaling in bed - Use for Mood Tracker or Daily Log",
+        "placement": "Mood Tracker Page, Daily Check-in"
+      },
+      {
+        "category": "Abstract/UI",
+        "url": "https://images.pexels.com/photos/6404192/pexels-photo-6404192.jpeg",
+        "description": "Soft pastel fluid shapes - Use for backgrounds or card decorations",
+        "placement": "Dashboard Backgrounds, Empty States"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px (Light/Elegant)",
+      "usage": "Use Lucide icons for all UI elements. For specific medical/health icons not in Lucide, use Phosphor Icons."
+    }
+  },
+  "motion_guidelines": {
+    "page_transitions": "Use framer-motion. Initial: { opacity: 0, y: 20 }, Animate: { opacity: 1, y: 0 }, Exit: { opacity: 0, y: -20 }",
+    "micro_interactions": "Buttons should scale(0.98) on tap. Cards should lift (-translate-y-1) on hover.",
+    "loading_states": "Use skeleton loaders with a 'shimmer' effect, not just static gray boxes."
+  },
+  "accessibility_rules": {
+    "contrast": "Ensure text meets APCA standards. Use text-shadow on images.",
+    "focus_states": "Visible focus rings are mandatory. Use ring-2 ring-primary ring-offset-2.",
+    "testing": "All interactive elements must have data-testid attributes."
+  },
+  "instructions_to_main_agent": [
+    "1. UPDATE /app/frontend/src/index.css with the provided CSS variables and @import.",
+    "2. UPDATE /app/frontend/tailwind.config.js to extend the theme with the new colors and radius.",
+    "3. CREATE a 'Layout' component that handles the navigation and responsive padding.",
+    "4. USE the provided image URLs for the respective pages. Do not use placeholders.",
+    "5. IMPLEMENT the 'Tetris Grid' for the landing page and 'Control Room Grid' for the dashboard.",
+    "6. ENSURE all Shadcn components are customized to match the 'Organic & Earthy' theme (rounded corners, soft shadows).",
+    "7. REMEMBER: You are building a React JS app (not TSX). Use .js and .jsx extensions correctly."
+  ],
+  "universal_guidelines": {
+    "anti_slop": "Avoid generic centered layouts. Use asymmetry. Avoid default blue/gray palettes.",
+    "component_reuse": "Check /app/frontend/src/components/ui before creating new components.",
+    "export_convention": "Named exports for components, Default exports for pages.",
+    "toasts": "Use 'sonner' for notifications."
+  }
+}
